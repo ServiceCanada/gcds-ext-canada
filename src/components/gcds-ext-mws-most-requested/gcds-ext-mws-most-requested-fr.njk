@@ -1,0 +1,84 @@
+---
+layout: layouts/component.njk
+title: En demande
+lang: fr
+component: gcds-ext-mws-most-requested
+altPage: /en/components/most-requested/index.html
+permalink: /fr/composants/en-demande/index.html
+fullWidth: true
+---
+
+<gcds-container layout="page">
+    <h1>En demande</h1>
+    <p>Le composant <code>&lt;gcds-ext-mws-most-requested&gt;</code> présente une courte liste de liens très demandés.</p>
+
+    <h2>Par défaut</h2>
+</gcds-container>
+<gcds-ext-mws-most-requested heading="En demande">
+    <gcds-ext-mws-most-requested-item href="#">[Hyperlien de tâche principale avec un très long nom de tâche qui s’étend sur deux lignes 1]</gcds-ext-mws-most-requested-item>
+    <gcds-ext-mws-most-requested-item href="#">[Hyperlien de tâche principale 2]</gcds-ext-mws-most-requested-item>
+    <gcds-ext-mws-most-requested-item href="#">[Hyperlien de tâche principale 3]</gcds-ext-mws-most-requested-item>
+    <gcds-ext-mws-most-requested-item href="#">[Hyperlien de tâche principale 4]</gcds-ext-mws-most-requested-item>
+    <gcds-ext-mws-most-requested-item href="#">[Hyperlien de tâche principale 5]</gcds-ext-mws-most-requested-item>
+    <gcds-ext-mws-most-requested-item href="#">[Hyperlien de tâche principale avec un très long nom de tâche qui s’étend sur deux lignes 6]</gcds-ext-mws-most-requested-item>
+</gcds-ext-mws-most-requested>
+<gcds-container layout="page">
+    {% highlight "html" %}
+<gcds-ext-mws-most-requested heading="En demande">
+    <gcds-ext-mws-most-requested-item href="#">[Hyperlien de tâche principale avec un très long nom de tâche qui s’étend sur deux lignes 1]</gcds-ext-mws-most-requested-item>
+    <gcds-ext-mws-most-requested-item href="#">[Hyperlien de tâche principale 2]</gcds-ext-mws-most-requested-item>
+    <gcds-ext-mws-most-requested-item href="#">[Hyperlien de tâche principale 3]</gcds-ext-mws-most-requested-item>
+    <gcds-ext-mws-most-requested-item href="#">[Hyperlien de tâche principale 4]</gcds-ext-mws-most-requested-item>
+    <gcds-ext-mws-most-requested-item href="#">[Hyperlien de tâche principale 5]</gcds-ext-mws-most-requested-item>
+    <gcds-ext-mws-most-requested-item href="#">[Hyperlien de tâche principale avec un très long nom de tâche qui s’étend sur deux lignes 6]</gcds-ext-mws-most-requested-item>
+</gcds-ext-mws-most-requested>
+    {% endhighlight %}
+
+    <h2>Contenu de lien enrichi</h2>
+    <p>Utilisez un balisage de langue en ligne lorsqu’un lien contient du texte dans une autre langue. Les technologies d’assistance peuvent ainsi utiliser la bonne prononciation.</p>
+</gcds-container>
+<gcds-ext-mws-most-requested heading="En demande">
+    <gcds-ext-mws-most-requested-item href="#">Se connecter à <span lang="en">My Service Canada Account</span></gcds-ext-mws-most-requested-item>
+    <gcds-ext-mws-most-requested-item href="#">Demander des prestations</gcds-ext-mws-most-requested-item>
+    <gcds-ext-mws-most-requested-item href="#">Vérifier les délais de traitement</gcds-ext-mws-most-requested-item>
+</gcds-ext-mws-most-requested>
+<gcds-container layout="page">
+    {% highlight "html" %}
+<gcds-ext-mws-most-requested heading="En demande">
+    <gcds-ext-mws-most-requested-item href="#">Se connecter à <span lang="en">My Service Canada Account</span></gcds-ext-mws-most-requested-item>
+    <gcds-ext-mws-most-requested-item href="#">Demander des prestations</gcds-ext-mws-most-requested-item>
+    <gcds-ext-mws-most-requested-item href="#">Vérifier les délais de traitement</gcds-ext-mws-most-requested-item>
+</gcds-ext-mws-most-requested>
+    {% endhighlight %}
+
+    <h2>Exactement deux éléments</h2>
+</gcds-container>
+<gcds-ext-mws-most-requested heading="En demande">
+    <gcds-ext-mws-most-requested-item href="#">[Hyperlien de tâche principale 1]</gcds-ext-mws-most-requested-item>
+    <gcds-ext-mws-most-requested-item href="#">[Hyperlien de tâche principale 2]</gcds-ext-mws-most-requested-item>
+</gcds-ext-mws-most-requested>
+<gcds-container layout="page">
+    {% highlight "html" %}
+<gcds-ext-mws-most-requested heading="En demande">
+    <gcds-ext-mws-most-requested-item href="#">[Hyperlien de tâche principale 1]</gcds-ext-mws-most-requested-item>
+    <gcds-ext-mws-most-requested-item href="#">[Hyperlien de tâche principale 2]</gcds-ext-mws-most-requested-item>
+</gcds-ext-mws-most-requested>
+    {% endhighlight %}
+
+    <h2>Titre masqué</h2>
+</gcds-container>
+<gcds-ext-mws-most-requested heading="En demande" hide-heading>
+    <gcds-ext-mws-most-requested-item href="#">[Hyperlien de tâche principale 1]</gcds-ext-mws-most-requested-item>
+    <gcds-ext-mws-most-requested-item href="#">[Hyperlien de tâche principale 2]</gcds-ext-mws-most-requested-item>
+    <gcds-ext-mws-most-requested-item href="#">[Hyperlien de tâche principale 3]</gcds-ext-mws-most-requested-item>
+</gcds-ext-mws-most-requested>
+<gcds-container layout="page">
+    {% highlight "html" %}
+<gcds-ext-mws-most-requested heading="En demande" hide-heading>
+    <gcds-ext-mws-most-requested-item href="#">[Hyperlien de tâche principale 1]</gcds-ext-mws-most-requested-item>
+    <gcds-ext-mws-most-requested-item href="#">[Hyperlien de tâche principale 2]</gcds-ext-mws-most-requested-item>
+    <gcds-ext-mws-most-requested-item href="#">[Hyperlien de tâche principale 3]</gcds-ext-mws-most-requested-item>
+</gcds-ext-mws-most-requested>
+    {% endhighlight %}
+
+</gcds-container>

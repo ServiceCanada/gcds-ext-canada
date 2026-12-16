@@ -24,17 +24,29 @@
     "start": "npm run build && concurrently \"npm run watch:stencil\" \"npm run watch:docs\"",
     "docs:build": "npm run build && eleventy",
     "docs:serve": "npm run build && eleventy --serve",
-    "test": "npx playwright test"
+    "pretest": "npm run build",
+    "test": "npm run test:unit && npm run test:e2e",
+    "test:unit": "stencil test --spec",
+    "test:e2e": "npx playwright test",
+    "test:visual": "npx playwright test --config=playwright.visual.config.ts",
+    "test:visual:update": "npx playwright test --config=playwright.visual.config.ts --update-snapshots",
+    "test:watch": "stencil test --spec --e2e --watchAll",
+    "test:coverage": "stencil test --spec --coverage --coverageDirectory=./coverage/spec && PW_COVERAGE=1 npx playwright test"
   },
   "devDependencies": {
     "@11ty/eleventy": "^3.1.6",
     "@11ty/eleventy-plugin-syntaxhighlight": "^5.0.2",
+    "@axe-core/playwright": "^4.14.1",
+    "@bgotink/playwright-coverage": "^0.3.2",
     "@gcds-core/tokens": "^1.6.0",
     "@playwright/test": "^1.65.1",
     "@stencil/core": "^4.43.5",
     "@stencil/playwright": "^0.6.1",
+    "@types/jest": "^29.5.14",
     "concurrently": "^10.0.4",
     "http-server": "^14.1.1",
+    "jest": "^29.7.0",
+    "jest-cli": "^29.7.0",
     "typescript": "^5.8.2"
   },
   "peerDependencies": {
