@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Most requested end-to-end tests</title>
+    <link
+      rel="stylesheet"
+      href="https://cdn.design-system.canada.ca/@gcds-core/components@1.8.0/dist/gcds/gcds.css"
+    />
+    <script
+      type="module"
+      src="https://cdn.design-system.canada.ca/@gcds-core/components@1.8.0/dist/gcds/gcds.esm.js"
+    ></script>
+    <script type="module" src="/build/gcds-ext-mws.esm.js"></script>
+  </head>
+  <body>
+    <main>
+      <h1>Services</h1>
+      <gcds-ext-mws-most-requested heading="Most requested">
+        <gcds-ext-mws-most-requested-item href="/services/benefits">
+          Benefits
+        </gcds-ext-mws-most-requested-item>
+        <gcds-ext-mws-most-requested-item href="/services/taxes" text="Taxes">
+        </gcds-ext-mws-most-requested-item>
+        <gcds-ext-mws-most-requested-item id="account" href="/my-account">
+          Sign in to <span lang="fr">Mon dossier</span>
+        </gcds-ext-mws-most-requested-item>
+      </gcds-ext-mws-most-requested>
+    </main>
+  </body>
+</html>

@@ -1,0 +1,20 @@
+{
+  "name": {
+    "en": "Most requested",
+    "fr": "En demande"
+  },
+  "tag": "gcds-ext-mws-most-requested",
+  "image": {
+    "en": "preview-most-requested.svg",
+    "fr": "preview-most-requested.svg"
+  },
+  "description": {
+    "en": "Presents a short list of high-demand links.",
+    "fr": "Présente une courte liste de liens très demandés."
+  },
+  "status": "draft",
+  "docsPath": {
+    "en": "most-requested",
+    "fr": "en-demande"
+  }
+}

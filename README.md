@@ -94,24 +94,45 @@ Component API metadata is generated directly from the Stencil source to ensure d
 
 ## Testing
 
+The test suite has three layers:
+
+* Specification tests render components with Stencil's test DOM and check their
+  markup and component logic.
+* End-to-end tests run the compiled components in Chromium and check browser
+  behaviour, keyboard use, and selected accessibility rules.
+* Visual tests compare component previews with screenshots made on Linux in
+  GitHub Actions.
+
+Run specification tests:
+
+```bash
+npm run test:unit
+```
+
 Run end-to-end tests:
+
+```bash
+npm run test:e2e
+```
+
+Run specification and end-to-end tests together. The build runs first:
 
 ```bash
 npm test
 ```
 
-Run tests with the Playwright UI:
+Run visual comparisons:
 
 ```bash
-npm run test:ui
+npm run test:visual
 ```
 
-Run tests in headed mode:
+Use `npm run test:watch` while developing specification tests and
+`npm run test:coverage` to create specification and browser coverage reports.
 
-```bash
-npm run test:headed
-```
-
+Visual baselines come from the **Update visual snapshots** GitHub Actions
+workflow, not from a local run. Choose the pull request branch when starting
+that workflow; it commits the generated Linux baselines to the branch.
 
 ## Using Components
 
