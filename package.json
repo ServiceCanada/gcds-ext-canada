@@ -1,6 +1,6 @@
 {
   "name": "gcds-ext-mws",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "private": true,
   "description": "Government of Canada Design System extension - Canada.ca managed web services suite",
   "main": "dist/index.cjs.js",
