@@ -16,10 +16,10 @@
 
 ## Slots
 
-| Slot        | Description                        |
-| ----------- | ---------------------------------- |
-|             | The main content of the container. |
-| `"heading"` | Custom heading content.            |
+| Slot        | Description                                                                                     |
+| ----------- | ----------------------------------------------------------------------------------------------- |
+|             | Service items displayed in the grid. Provide one or more `gcds-ext-mws-services-item` elements. |
+| `"heading"` | Custom heading content.                                                                         |
 
 
 ## Dependencies
