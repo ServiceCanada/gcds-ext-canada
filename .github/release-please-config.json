@@ -1,0 +1,24 @@
+{
+  "$schema": "https://raw.githubusercontent.com/googleapis/release-please/main/schemas/config.json",
+  "bootstrap-sha": "5ccd09d62c411639760ad737b340fb75814c3a9d",
+  "packages": {
+    ".": {
+      "release-type": "node",
+      "bump-minor-pre-major": true,
+      "prerelease": true
+    }
+  },
+  "changelog-sections": [
+    { "type": "feat", "section": ":rocket: New Features" },
+    { "type": "fix", "section": ":wrench: Bug Fixes" },
+    { "type": "perf", "section": ":gear: Performance Improvements" },
+    { "type": "refactor", "section": ":broom: Code Refactoring" },
+    { "type": "revert", "section": ":arrows_counterclockwise: Reverts" },
+    { "type": "docs", "section": "Documentation", "hidden": true },
+    { "type": "chore", "section": "Miscellaneous Chores", "hidden": true },
+    { "type": "style", "section": "Styles", "hidden": true },
+    { "type": "test", "section": "Tests", "hidden": true },
+    { "type": "build", "section": "Build System", "hidden": true },
+    { "type": "ci", "section": "Continuous Integration", "hidden": true }
+  ]
+}

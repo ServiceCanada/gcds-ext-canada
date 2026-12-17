@@ -144,6 +144,38 @@ Before submitting a pull request:
 3. Verify accessibility requirements.
 4. Ensure all builds and tests pass.
 
+### Conventional Commits and releases
+
+This repository uses [Conventional Commits](https://www.conventionalcommits.org/) with Release Please. The PR title checker validates titles when a pull request is opened, edited, reopened, or updated with new commits. Release Please reads the merged commit history to prepare a release pull request, update package versions and `CHANGELOG.md`, and publish a GitHub release when that release PR is merged.
+
+Use this format for the pull request title:
+
+```text
+type(scope)!: short description
+```
+
+The scope is optional and can identify a component or area, such as `feat(combobox): add filtering`. The `!` is optional and marks a breaking change, for example `feat!: replace the selection API`. Keep the description after the colon concise and specific.
+
+The title checker accepts these types:
+
+| Type | Use |
+| --- | --- |
+| `feat` | A new feature. |
+| `fix` | A code change that neither fixes a bug nor adds a feature. |
+| `perf` | A code change that improves performance. |
+| `refactor` | A code change that neither fixes a bug nor adds a feature. |
+| `revert` | Reverts a previous commit. |
+| `docs` | Documentation only changes. |
+| `test` | Adding missing tests or correcting existing tests. |
+| `build` | Changes that affect the build system or external dependencies. |
+| `ci` | Changes to our CI configuration files and scripts. |
+| `chore` | Other changes that don't modify src or test files. |
+| `style` | Changes that do not affect the meaning of the code (white-space, formatting, missing semi-colons, etc). |
+
+`feat` and `fix` changes are included as new features and bug fixes in the release notes. The Release Please configuration also hides `docs`, `test`, `build`, `ci`, `chore`, and `style` entries from the generated changelog.
+
+For a pull request with a single commit, the checker also requires the commit title to match the PR title. This keeps the resulting commit message consistent with the title Release Please uses for release notes.
+
 ## Related Resources
 
 * [GC Design System](https://design-system.canada.ca/)
