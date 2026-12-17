@@ -2,7 +2,7 @@ import { Component, Prop, h, Element, Watch } from '@stencil/core';
 
 /**
  * @slot heading - Custom heading content.
- * @slot - The main content of the container.
+ * @slot - Service items displayed in the grid. Provide one or more `gcds-ext-mws-services-item` elements.
  */
 @Component({
   tag: 'gcds-ext-mws-services',
@@ -40,6 +40,18 @@ export class GcdsExtMwsServices {
 
   componentWillLoad() {
     this.validateColumns(this.columns);
+  }
+
+  componentDidLoad() {
+    const hasServiceItem = Array.from(this.host.children).some(
+      child => child.tagName.toLowerCase() === 'gcds-ext-mws-services-item',
+    );
+
+    if (!hasServiceItem) {
+      console.warn(
+        '[gcds-ext-mws-services] No direct gcds-ext-mws-services-item children were found. Add at least one service item to populate the grid.',
+      );
+    }
   }
 
   private getGridColumns() {
