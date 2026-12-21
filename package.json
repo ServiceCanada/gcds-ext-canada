@@ -27,13 +27,13 @@
     "test": "npx playwright test"
   },
   "devDependencies": {
-    "@11ty/eleventy": "^3.1.6",
+    "@11ty/eleventy": "^3.1.8",
     "@11ty/eleventy-plugin-syntaxhighlight": "^5.0.2",
-    "@gcds-core/tokens": "^1.6.0",
-    "@playwright/test": "^1.65.1",
-    "@stencil/core": "^4.43.5",
-    "@stencil/playwright": "^0.6.1",
-    "concurrently": "^10.0.4",
+    "@gcds-core/tokens": "^1.8.0",
+    "@playwright/test": "^1.66.1",
+    "@stencil/core": "^4.45.6",
+    "@stencil/playwright": "^0.6.2",
+    "concurrently": "^10.1.0",
     "http-server": "^14.1.1",
     "typescript": "^5.8.2"
   },
