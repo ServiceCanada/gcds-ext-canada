@@ -1,0 +1,84 @@
+---
+layout: layouts/component.njk
+title: Most requested
+lang: en
+component: gcds-ext-mws-most-requested
+altPage: /fr/composants/en-demande/index.html
+permalink: /en/components/most-requested/index.html
+fullWidth: true
+---
+
+<gcds-container layout="page">
+    <h1>Most requested</h1>
+    <p>The <code>&lt;gcds-ext-mws-most-requested&gt;</code> component presents a short list of high-demand links.</p>
+
+    <h2>Default</h2>
+</gcds-container>
+<gcds-ext-mws-most-requested heading="Most requested">
+    <gcds-ext-mws-most-requested-item href="#">[Top task hyperlink with a very long task name that spans over two lines 1]</gcds-ext-mws-most-requested-item>
+    <gcds-ext-mws-most-requested-item href="#">[Top task hyperlink 2]</gcds-ext-mws-most-requested-item>
+    <gcds-ext-mws-most-requested-item href="#">[Top task hyperlink 3]</gcds-ext-mws-most-requested-item>
+    <gcds-ext-mws-most-requested-item href="#">[Top task hyperlink 4]</gcds-ext-mws-most-requested-item>
+    <gcds-ext-mws-most-requested-item href="#">[Top task hyperlink 5]</gcds-ext-mws-most-requested-item>
+    <gcds-ext-mws-most-requested-item href="#">[Top task hyperlink with a very long task name that spans over two lines 6]</gcds-ext-mws-most-requested-item>
+</gcds-ext-mws-most-requested>
+<gcds-container layout="page">
+    {% highlight "html" %}
+<gcds-ext-mws-most-requested heading="Most requested">
+    <gcds-ext-mws-most-requested-item href="#">[Top task hyperlink with a very long task name that spans over two lines 1]</gcds-ext-mws-most-requested-item>
+    <gcds-ext-mws-most-requested-item href="#">[Top task hyperlink 2]</gcds-ext-mws-most-requested-item>
+    <gcds-ext-mws-most-requested-item href="#">[Top task hyperlink 3]</gcds-ext-mws-most-requested-item>
+    <gcds-ext-mws-most-requested-item href="#">[Top task hyperlink 4]</gcds-ext-mws-most-requested-item>
+    <gcds-ext-mws-most-requested-item href="#">[Top task hyperlink 5]</gcds-ext-mws-most-requested-item>
+    <gcds-ext-mws-most-requested-item href="#">[Top task hyperlink with a very long task name that spans over two lines 6]</gcds-ext-mws-most-requested-item>
+</gcds-ext-mws-most-requested>
+    {% endhighlight %}
+
+    <h2>Rich link content</h2>
+    <p>Use inline language markup when a link includes text in another language so assistive technology can use the right pronunciation.</p>
+</gcds-container>
+<gcds-ext-mws-most-requested heading="Most requested">
+    <gcds-ext-mws-most-requested-item href="#">Sign in to <span lang="fr">Mon dossier</span></gcds-ext-mws-most-requested-item>
+    <gcds-ext-mws-most-requested-item href="#">Apply for benefits</gcds-ext-mws-most-requested-item>
+    <gcds-ext-mws-most-requested-item href="#">Check processing times</gcds-ext-mws-most-requested-item>
+</gcds-ext-mws-most-requested>
+<gcds-container layout="page">
+    {% highlight "html" %}
+<gcds-ext-mws-most-requested heading="Most requested">
+    <gcds-ext-mws-most-requested-item href="#">Sign in to <span lang="fr">Mon dossier</span></gcds-ext-mws-most-requested-item>
+    <gcds-ext-mws-most-requested-item href="#">Apply for benefits</gcds-ext-mws-most-requested-item>
+    <gcds-ext-mws-most-requested-item href="#">Check processing times</gcds-ext-mws-most-requested-item>
+</gcds-ext-mws-most-requested>
+    {% endhighlight %}
+
+    <h2>Exactly two items</h2>
+</gcds-container>
+<gcds-ext-mws-most-requested heading="Most requested">
+    <gcds-ext-mws-most-requested-item href="#">[Top task hyperlink 1]</gcds-ext-mws-most-requested-item>
+    <gcds-ext-mws-most-requested-item href="#">[Top task hyperlink 2]</gcds-ext-mws-most-requested-item>
+</gcds-ext-mws-most-requested>
+<gcds-container layout="page">
+    {% highlight "html" %}
+<gcds-ext-mws-most-requested heading="Most requested">
+    <gcds-ext-mws-most-requested-item href="#">[Top task hyperlink 1]</gcds-ext-mws-most-requested-item>
+    <gcds-ext-mws-most-requested-item href="#">[Top task hyperlink 2]</gcds-ext-mws-most-requested-item>
+</gcds-ext-mws-most-requested>
+    {% endhighlight %}
+
+    <h2>Hidden heading</h2>
+</gcds-container>
+<gcds-ext-mws-most-requested heading="Most requested" hide-heading>
+    <gcds-ext-mws-most-requested-item href="#">[Top task hyperlink 1]</gcds-ext-mws-most-requested-item>
+    <gcds-ext-mws-most-requested-item href="#">[Top task hyperlink 2]</gcds-ext-mws-most-requested-item>
+    <gcds-ext-mws-most-requested-item href="#">[Top task hyperlink 3]</gcds-ext-mws-most-requested-item>
+</gcds-ext-mws-most-requested>
+<gcds-container layout="page">
+    {% highlight "html" %}
+<gcds-ext-mws-most-requested heading="Most requested" hide-heading>
+    <gcds-ext-mws-most-requested-item href="#">[Top task hyperlink 1]</gcds-ext-mws-most-requested-item>
+    <gcds-ext-mws-most-requested-item href="#">[Top task hyperlink 2]</gcds-ext-mws-most-requested-item>
+    <gcds-ext-mws-most-requested-item href="#">[Top task hyperlink 3]</gcds-ext-mws-most-requested-item>
+</gcds-ext-mws-most-requested>
+    {% endhighlight %}
+
+</gcds-container>

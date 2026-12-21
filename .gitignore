@@ -3,8 +3,11 @@ dist/
 loader/
 www/
 _site/
+coverage/
 test-results/
+playwright-report/
 blob-report/
+playwright/.cache/
 .DS_Store
 *.log
 .stencil/

@@ -29,16 +29,17 @@ export const config: Config = {
       type: 'www',
       serviceWorker: null,
       copy: [
-        { 
-          src: '**/test/*.html',
-          dest: 'test'
-        } // For e2e tests, copy the test HTML files to the www/ output.
+        { src: '**/test/*.e2e.html' },
+        { src: '**/test/*.visual.html' },
       ],
     },
   ],
   testing: {
-    // We use Playwright (see /tests/e2e) instead of Stencil's built-in
-    // Jest/Puppeteer testing, so Stencil's test runner is left disabled.
-    browserHeadless: true,
+    // Stencil uses Jest for component specification tests.
+    browserHeadless: 'shell',
+    roots: ['src'],
+    transform: {
+      '^.+\\.(ts|tsx|js|jsx|css)$': '@stencil/core/testing/jest-preprocessor',
+    },
   },
 };
