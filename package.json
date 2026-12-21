@@ -35,7 +35,7 @@
     "@stencil/playwright": "^0.6.1",
     "concurrently": "^10.0.4",
     "http-server": "^14.1.1",
-    "typescript": "^5.8.2"
+    "typescript": "^7.1.2"
   },
   "peerDependencies": {
     "@gcds-core/components": "^1.8.0"
